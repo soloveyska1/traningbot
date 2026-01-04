@@ -1,4 +1,47 @@
-# AI Fitness Coach / Mentor - Technical Architecture
+# AI Fitness Coach / Mentor - Personal Training Bot
+
+**Персонализированный AI-тренер, наставник и мотиватор с учётом особенностей здоровья.**
+
+---
+
+## Telegram Bot (Рабочий прототип)
+
+### Быстрый старт
+
+```bash
+# 1. Установи зависимости
+pip install -r requirements.txt
+
+# 2. Запусти бота
+python main.py
+```
+
+Бот уже настроен с токеном и готов к работе!
+
+### Возможности бота
+
+- **Персонализированный онбординг** - учитывает ДЦП, проблемы с сосудами, геморрой
+- **Утренний чек-ин** - сон, энергия, симптомы → расчёт готовности
+- **AI-генерация тренировок** - под твои особенности и состояние
+- **Система безопасности** - автоматические ограничения и предупреждения
+- **Трекинг прогресса** - стрики, рекорды, статистика
+- **Чат с AI-тренером** - можно задать любой вопрос
+
+### Команды
+
+```
+/start    - Начать работу
+/menu     - Главное меню
+/workout  - Тренировка на сегодня
+/checkin  - Утренний чек-ин
+/progress - Мой прогресс
+/coach    - Чат с тренером
+/help     - Справка
+```
+
+---
+
+## Technical Architecture
 
 **A comprehensive, AI-powered personalized fitness coaching platform that generates complete training programs, adapts dynamically to user progress, and provides psychological support for sustainable fitness transformation.**
 
